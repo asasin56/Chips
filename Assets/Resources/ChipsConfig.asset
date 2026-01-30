@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 954e4db3100c4ba1920304c066f49368, type: 3}
+  m_Name: ChipsConfig
+  m_EditorClassIdentifier: 
+  _bottomGreyValue: 0.255
+  _baseGreyScale: 0.3
+  _offsetPercent: 0.15
+  _shakeLoopDuration: {x: 0.1, y: 0.55}
+  _increasingSpeed: {x: 0.8, y: 2}
+  _redBorders: {x: 0.8, y: 1}
+  _greenBorders: {x: 0.6, y: 0.8}
+  _yellowBorders: {x: 0.4, y: 0.6}
+  _yellowWinRate: 0.4
+  _greenWinRate: 0.85
+  _redWinRate: 0.15
+  _poolAwaitTime: 3.5
